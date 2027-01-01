@@ -9,3 +9,10 @@ Web Development (2026-27 Sem 1) experiments, assignments, and course certificate
 - [`Certificates/`](Certificates/) — Course completion certificate images:
   - [`Introduction to HTML Certificate.png`](Certificates/Introduction%20to%20HTML%20Certificate.png)
   - [`Introduction to CSS Certificate.png`](Certificates/Introduction%20to%20CSS%20Certificate.png)
+- [`Project/`](Project/) — **AnimeVerse - Anime Reviews** web project:
+  - [`AnimeVerse.html`](Project/AnimeVerse.html)
+  - [`AnimeVerse Output.png`](Project/AnimeVerse%20Output.png)
+
+## Project Output
+
+![AnimeVerse Output](Project/AnimeVerse%20Output.png)
